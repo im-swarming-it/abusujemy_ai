@@ -1,0 +1,11 @@
+Wrzuć pliki o tych nazwach, a strona sama je podmieni (bez zmian w kodzie).
+
+hero.mp4            film w tle, np. fontanna wrocławska (1920x1080, 15-30 s, bez dźwięku, do ok. 10 MB)
+hero-1.jpg ... 4    cztery kadry wokół nazwiska
+piekna-i-bestia.jpg, salome.jpg, turandot.jpg, mikro-makro.jpg, carmen.jpg,
+napoj-milosny.jpg, torun.jpg, holender.jpg, pierscien.jpg
+oferta-rezyseria.jpg, oferta-pokazy.jpg, oferta-projekty.jpg, oferta-obsluga.jpg
+
+Zdjęcia: poziome, min. 1600 px szerokości, format .jpg.
+Starsze realizacje: www.palewicz.info/galeria.php. Używaj tylko zdjęć, do których są prawa
+(sprawdź autorów, np. przy zdjęciach z teatrów).

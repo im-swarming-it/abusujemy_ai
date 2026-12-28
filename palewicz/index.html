@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bogumił Palewicz — reżyser światła</title>
+<meta name="description" content="Reżyseria światła: fontanny multimedialne, opera, widowiska plenerowe. Wrocław.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="blackout" aria-hidden="true"></div>
+<div class="spot" aria-hidden="true"></div>
+<div class="spot-trail t1" aria-hidden="true"></div>
+<div class="spot-trail t2" aria-hidden="true"></div>
+<div class="spot-trail t3" aria-hidden="true"></div>
+<div class="fader" aria-hidden="true"><i></i><span>00</span></div>
+
+<header class="top">
+  <a href="#start" class="logo">BODIGI</a>
+  <nav>
+    <a href="#realizacje">Realizacje</a>
+    <a href="#oferta">Oferta</a>
+    <a href="#droga">Droga</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+  <a class="btn solid" href="#kontakt">Zaplanuj pokaz</a>
+</header>
+
+<main>
+<section class="hero" id="start">
+  <canvas id="water" aria-hidden="true"></canvas>
+  <video id="film" muted loop playsinline preload="auto" aria-hidden="true"><source src="media/hero.mp4" type="video/mp4"></video>
+  <div class="tiles" aria-hidden="true">
+    <figure class="t1" data-depth="18" data-img="media/hero-1.jpg" data-art="opera"></figure>
+    <figure class="t2" data-depth="34" data-img="media/hero-2.jpg" data-art="fountain"></figure>
+    <figure class="t3" data-depth="12" data-img="media/hero-3.jpg" data-art="beam"></figure>
+    <figure class="t4" data-depth="26" data-img="media/hero-4.jpg" data-art="screen"></figure>
+  </div>
+  <h1><span>Bogumił</span><span>Palewicz</span></h1>
+  <p class="lead">Reżyser i programista światła.<br>Fontanny multimedialne, opera, widowiska.</p>
+  <a class="btn" href="#realizacje">Zobacz realizacje</a>
+</section>
+
+<section class="statement">
+  <p data-light>Światło prowadzi wzrok, buduje przestrzeń i gra z muzyką. Od sceny operowej po taflę wody przed Halą Stulecia.</p>
+</section>
+
+<section class="projects" id="realizacje">
+  <h2>Nasze<br>projekty</h2>
+  <div class="filters" role="group" aria-label="Filtr projektów">
+    <button class="on" data-f="all">Wszystkie</button>
+    <button data-f="fontanny">Fontanny</button>
+    <button data-f="opera">Opera</button>
+    <button data-f="plener">Widowiska</button>
+  </div>
+  <div class="rail" id="rail" tabindex="0"></div>
+  <div class="meta">
+    <div aria-live="polite"><small id="cat"></small><h3 id="title"></h3><p id="info"></p></div>
+    <div class="arrows"><button data-step="-1">Poprzedni</button><button data-step="1">Następny</button></div>
+  </div>
+</section>
+
+<section class="offer" id="oferta">
+  <div class="slides" id="slides"></div>
+  <div class="copy" aria-live="polite"><h2 id="oTitle"></h2><p id="oText"></p><small id="oNum"></small></div>
+  <button class="chev prev" aria-label="Poprzednia usługa"></button>
+  <button class="chev next" aria-label="Następna usługa"></button>
+</section>
+
+<section class="path" id="droga">
+  <h2>Droga<br>światła</h2>
+  <ol>
+    <li><small>Początki</small><p>Koncerty (m.in. Sonique) i spektakle, m.in. w Teatrze Muzycznym Capitol we Wrocławiu.</p></li>
+    <li><small>Na lodzie</small><p>Programista świateł w rewiach Holiday on Ice.</p></li>
+    <li><small>Meksyk</small><p>Szef oświetlenia i reżyser świateł Tihany Spectacular Circus podczas dwuletniego tournée.</p></li>
+    <li><small>Opera</small><p>Od 2004 r. współpraca z Operą Wrocławską, później z teatrami w całej Polsce.</p></li>
+    <li><small>Za granicą</small><p>Walencja, Bilbao, Madryt, Tel Awiw, Argentyna, Triest.</p></li>
+    <li><small>Woda</small><p>Oprawy świetlno-wodne fontann we Wrocławiu i Rzeszowie, pokazy m.in. w Toruniu, Łodzi, Szczecinie i Krakowie.</p></li>
+  </ol>
+</section>
+
+<section class="contact" id="kontakt">
+  <h2>Zapalmy<br><em>coś razem</em></h2>
+  <a class="mail" href="mailto:info@bodigi.info">info@bodigi.info</a>
+  <p><a href="tel:+48791997430">+48 791 997 430</a> · Wrocław</p>
+</section>
+</main>
+
+<aside class="tape-deck" id="tapeDeck" aria-label="Wybór taśmy projektowej">
+  <div class="tape-counter">
+    <small>tape</small>
+    <strong><span id="tapeNum">01</span><i>/</i><span id="tapeTotal">09</span></strong>
+  </div>
+  <svg class="tape-reels" viewBox="0 0 68 24" aria-hidden="true">
+    <g class="reel">
+      <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1"/>
+      <line x1="12" y1="3" x2="12" y2="21" stroke="currentColor" stroke-width="1"/>
+      <line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="1"/>
+      <line x1="5" y1="5" x2="19" y2="19" stroke="currentColor" stroke-width="1"/>
+      <line x1="19" y1="5" x2="5" y2="19" stroke="currentColor" stroke-width="1"/>
+    </g>
+    <g class="reel">
+      <circle cx="56" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1"/>
+      <line x1="56" y1="3" x2="56" y2="21" stroke="currentColor" stroke-width="1"/>
+      <line x1="47" y1="12" x2="65" y2="12" stroke="currentColor" stroke-width="1"/>
+      <line x1="49" y1="5" x2="63" y2="19" stroke="currentColor" stroke-width="1"/>
+      <line x1="63" y1="5" x2="49" y2="19" stroke="currentColor" stroke-width="1"/>
+    </g>
+  </svg>
+  <div class="tape-title">
+    <small id="tapeCat"></small>
+    <strong id="tapeName"></strong>
+  </div>
+  <div class="tape-controls">
+    <button id="tapePrev" aria-label="Poprzednia taśma">◀◀ Rew</button>
+    <button id="tapeNext" aria-label="Następna taśma">FF ▶▶</button>
+  </div>
+</aside>
+
+<script src="main.js"></script>
+</body>
+</html>
