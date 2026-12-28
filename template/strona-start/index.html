@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ed">
+  <meta name="description" content="Lokalna firma usługowa — oferta, realizacje i kontakt.">
+  <title>Nazwa firmy — Wrocław i okolice</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site-config.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Strona główna">
+      <span class="brand-mark" id="brand-mark">NF</span><span id="brand-name">Nazwa firmy</span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" class="nav" aria-label="Główna nawigacja">
+      <a href="#oferta">Oferta</a><a href="#realizacje" data-nav="work">Realizacje</a><a href="#ceny" data-nav="pricing">Ceny</a><a href="#kontakt" class="nav-cta">Kontakt</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero section-wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow" id="hero-eyebrow"></p>
+        <h1 id="hero-title"></h1>
+        <p class="lead" id="hero-text"></p>
+        <div class="actions"><a class="button button-primary" id="hero-action" href="#kontakt"></a><a class="text-link" href="#oferta">Zobacz ofertę <span aria-hidden="true">↘</span></a></div>
+        <p class="hero-location" id="hero-location"></p>
+      </div>
+      <div class="hero-visual" id="hero-visual" aria-label="Zdjęcie firmy"></div>
+    </section>
+    <section class="intro section-wrap" id="o-nas">
+      <p class="section-label">O firmie</p><div><h2 id="about-title"></h2><p class="body-large" id="about-text"></p></div>
+    </section>
+    <section class="section-wrap" id="oferta">
+      <div class="section-heading"><div><p class="section-label">Co robimy</p><h2>Prosta oferta. Jasne zasady.</h2></div><p class="section-aside" id="offer-aside"></p></div>
+      <div class="service-grid" id="service-list"></div>
+    </section>
+    <section class="work-section section-wrap" id="realizacje" data-section="work">
+      <div class="section-heading"><div><p class="section-label">Efekty pracy</p><h2 id="work-title"></h2></div><p class="section-aside">Kilka przykładów, które pokazują jak pracujemy.</p></div>
+      <div class="work-grid" id="work-list"></div>
+    </section>
+    <section class="pricing section-wrap" id="ceny" data-section="pricing">
+      <div class="section-heading"><div><p class="section-label">Bez niespodzianek</p><h2 id="pricing-title"></h2></div><p class="section-aside">Ostateczna wycena może zależeć od zakresu i stanu zlecenia.</p></div>
+      <div class="price-list" id="price-list"></div>
+    </section>
+    <section class="reviews section-wrap" id="opinie" data-section="reviews">
+      <p class="section-label">Dobre słowo</p><h2 id="reviews-title"></h2><div class="review-grid" id="review-list"></div>
+    </section>
+    <section class="faq-section section-wrap" id="pytania" data-section="faq">
+      <div><p class="section-label">Przed kontaktem</p><h2 id="faq-title"></h2></div><div class="faq-list" id="faq-list"></div>
+    </section>
+    <section class="contact section-wrap" id="kontakt">
+      <div class="contact-copy"><p class="section-label">Kontakt</p><h2 id="contact-title"></h2><p class="body-large" id="contact-text"></p><a class="button button-light" id="contact-action" href="#"></a></div>
+      <div class="contact-card" id="contact-card"></div>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand footer-brand" href="#top"><span class="brand-mark" id="footer-mark">NF</span><span id="footer-name">Nazwa firmy</span></a><p id="footer-note"></p><div class="footer-links" id="social-links"></div></footer>
+</body>
+</html>
